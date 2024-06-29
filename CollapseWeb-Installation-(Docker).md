@@ -2,11 +2,7 @@
 ```
 git clone https://github.com/dest4590/CollapseWeb
 ```
-2. Build the container image with: 
-```
-docker compose build
-```
-3. Edit `docker-compose.yml` with your preferred editor:
+2. Edit `docker-compose.yml` with your preferred editor:
  
   Change the ADMIN_USERNAME, ADMIN_PASSWORD, and ADMIN_EMAIL with your credentials.
  
@@ -16,7 +12,12 @@ docker compose build
       - 8001:8000
 ```
 
-Run the container with:
+3. Build the container image with: 
+```
+docker compose build
+```
+
+4. Run the container with:
 ```
 docker compose up -d
 ```
