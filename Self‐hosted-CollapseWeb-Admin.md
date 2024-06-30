@@ -4,7 +4,7 @@
 
 <img src="https://github.com/dest4590/CollapseLoader/assets/80628386/7712b7a0-0657-49e0-8106-d19f9f35c1ab" width=300>
 
-3. Select `Clients Loader` model
+3. Select `Clients in loader` model
 
 <img src="https://github.com/dest4590/CollapseLoader/assets/80628386/4341b26c-269c-4c61-9afe-1e0cfea393d3" width=300>
 
