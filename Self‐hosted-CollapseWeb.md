@@ -8,3 +8,5 @@ SECRET_KEY=django-insecure-bla-bla
 ```
 * Run `.\start.bat` file
 * Go to admin (/admin) and add clients
+
+[How to add clients](https://github.com/dest4590/CollapseLoader/wiki/Self%E2%80%90hosted-CollapseWeb-Admin)
