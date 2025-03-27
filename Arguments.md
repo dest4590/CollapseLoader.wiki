@@ -4,6 +4,7 @@
 - `-v`: Enable debug logging;
 - `--level`: Set log level. Choices are `debug`, `info`, `warning`, `error`, `critical`;
 - `--disable-analytics`: Disable analytics;
+- `--disable-updater`: Skip updater;
 - `--timeout`: Set timeout for network requests (integer);
 - `--crash`: Force crash;
 - `--api-url`: Set API URL;
